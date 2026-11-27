@@ -1,0 +1,19 @@
+
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.VC.db
+
+# Windows
+Thumbs.db
+desktop.ini
+.DS_Store
