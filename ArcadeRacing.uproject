@@ -28,6 +28,10 @@
 		{
 			"Name": "StudioTwin",
 			"Enabled": true
+		},
+		{
+			"Name": "MetaHumanCharacter",
+			"Enabled": true
 		}
 	]
 }
